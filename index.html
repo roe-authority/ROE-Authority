@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROE – Real One Executive</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      position: relative;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5em;
+      color: gold;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    header button {
+      background-color: gold;
+      color: #000;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1em;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    header button:hover {
+      background-color: #ffd700cc;
+    }
+
+    .collection {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .collection h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      color: gold;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background-color: #111;
+      padding: 25px 15px;
+      text-align: center;
+      border: 2px solid gold;
+      border-radius: 8px;
+      transition: 0.3s;
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+      border-color: #ffd700cc;
+    }
+
+    .product h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3em;
+      color: gold;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      font-size: 1em;
+      color: #fff;
+    }
+
+    .waitlist {
+      background-color: #111;
+      text-align: center;
+      padding: 50px 20px;
+      margin: 40px 0;
+      border-top: 2px solid gold;
+      border-bottom: 2px solid gold;
+    }
+
+    .waitlist h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      color: gold;
+      margin-bottom: 20px;
+    }
+
+    .waitlist p {
+      font-size: 1em;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .waitlist input[type="email"] {
+      padding: 12px 15px;
+      width: 250px;
+      border-radius: 5px;
+      border: none;
+      margin-bottom: 10px;
+      font-size: 1em;
+    }
+
+    .waitlist button {
+      background-color: gold;
+      color: #000;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .waitlist button:hover {
+      background-color: #ffd700cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 20px;
+      border-top: 1px solid gold;
+      font-size: 0.95em;
+      color: #fff;
+    }
+
+    @media(max-width: 500px){
+      header h1 { font-size: 2em; }
+      header p { font-size: 1em; }
+      .waitlist input[type="email"] { width: 70%; }
+      .waitlist button { width: 70%; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>ROE – Real One Executive</h1>
+    <p>Authority Wears</p>
+    <p>Not For Everyone. Just Leaders.</p>
+    <button>Join The Inner Circle</button>
+  </header>
+
+  <!-- Authority Collection -->
+  <section class="collection">
+    <h2>The Authority Collection</h2>
+    <div class="products">
+      <div class="product">
+        <h3>ROE Senator Wears 5-Star</h3>
+        <p>Join the waitlist to see more</p>
+      </div>
+      <div class="product">
+        <h3>ROE Cashmere</h3>
+        <p>Exclusive premium drop — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Native Wears</h3>
+        <p>Agbada & self-design options — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Executive Tee</h3>
+        <p>Luxury classic — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Authority Corduroy Pants & Shirt</h3>
+        <p>Men & Women — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Elite Vintage & Beach Wears</h3>
+        <p>Limited edition — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Leader Cap</h3>
+        <p>Awolowo design, Native Aso-Oke fila cap — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Jalabiha</h3>
+        <p>Jokonso texture — join the waitlist</p>
+      </div>
+      <div class="product">
+        <h3>ROE Baggy Trousers Collection</h3>
+        <p>Executive streetwear style — join the waitlist</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist Form -->
+  <section class="waitlist">
+    <h2>Join The ROE Inner Circle</h2>
+    <p>Access exclusive drops. Private releases. Executive privileges.</p>
+    <input type="email" placeholder="Enter your email">
+    <button>Request Access</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    ROE – Real One Executive | Not For Everyone. Just Leaders
+  </footer>
+
+</body>
+</html> 
